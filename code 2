@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+    <meta name="description" content="Official lesson of Biology 2, featuring our digestive system, its parts, and their uses and purpose.">
+    <!--title:Biology 2: the digestive system-->
+    <title>Biology 2: the digestive system</title>
+</head>
+<body style="font-family: Courier New;" bgcolor="#F5F5DC">
+<h1 style="color: #708238;" align="center">BIOLOGY 1: DIGESTIVE SYSTEM</h1>
+
+<a href="https://www.ibdrelief.com/learn/what-is-ibd/how-the-digestive-system-works" target="_blank">	
+	<img src="https://www.ibdrelief.com/uploads/resizes/digestive-system_c767x474.jpg" hspace="20" vspace="20" width="95%" hight="95%" border="2" alt="deigestive model" align="center"></a>
+    
+<hr width="600" size="5" color="#006400">
+
+<!--what is the digestive system-->
+<p style="color: #568203;" align="justify">The digestive system is a complex, 30-foot tract of organs—including the mouth, esophagus, stomach, small intestine, and large intestine—that breaks down food into nutrients using motion and enzymes. Accessory organs (liver, gallbladder, pancreas) aid this process. It converts food into energy and nutrients, absorbing them into the blood before eliminating waste.</p>
+<!--Its importance-->
+<p style="color: #568203;" align="justify"> The digestive system is crucial because it breaks down food and liquids into essential nutrients—such as carbohydrates, fats, and proteins—which the body absorbs for energy, growth, and cellular repair. It also removes waste products and maintains immune health, directly impacting overall well-being.</p>
+
+<h2 style="color: #708238;" align="center">THE PARTS OF THE DIGESTIVE SYSTEM</h2>
+<!--table of the parts of the digestive system and their uses-->
+<table border="1" cellspacing="2" cellpadding="5" width="100%" height="200" align="center" bgcolor="#AAD688">
+<caption style="background-color: #AAD688; color:#FFFFFF; font-size:20px"><b>The parts and their uses</b></caption>
+  <tr>
+    <th style="color:#FFFFFF">Degestive Organs</th>
+    <th style="color:#FFFFFF">Use</th>
+    <th style="color:#FFFFFF">Importance</th>
+  </tr>
+  <tr>
+  <!--Mouth-->
+    <td style="color:#FFFFFF"><b>Mouth</b></td>
+    <td style="color:#FFFFFF">the first part of the digestive tract. It processes food via chewing (mastication) and saliva. Use of communication and also aids the respiratory system</td>
+    <td style="color:#FFFFFF">serves as the primary entry point for nutrition (eating/drinking), the main tool for communication (speaking/singing), and a critical part of the respiratory system</td>
+  </tr>
+  <tr>
+  <!--Throat-->
+     <td style="color:#FFFFFF"><b>Throat</b></td>
+    <td style="color:#FFFFFF">after leaving the mouth the food travels through your throat (also known as the pharynx) towards the esophagus</td>
+    <td style="color:#FFFFFF">is the primary passage for breathing, swallowing, and producing speech</td>
+  </tr>
+  <tr>
+  <!--Esophagus-->
+     <td style="color:#FFFFFF"><b>Esophagus</b></td>
+    <td style="color:#FFFFFF">connects the throat and the stomach</td>
+    <td style="color:#FFFFFF">use for transporting food, liquids, and saliva from the pharynx to the stomach via coordinated muscle contractions called peristalsis</td>
+  </tr>
+    <tr>
+    <!--Stomach-->
+     <td style="color:#FFFFFF"><b>Stomach</b></td>
+    <td style="color:#FFFFFF">temporarily stores food (up to 3–4 hours) and breaks it down into a liquid mixture called chyme</td>
+    <td style="color:#FFFFFF">use for digestion, acting as a muscular reservoir that stores food, breaks it down mechanically via churning, and initiates chemical digestion</td>
+  </tr>
+    <tr>
+    <!--Small intestine-->
+     <td style="color:#FFFFFF"><b>Small intestine</b></td>
+    <td style="color:#FFFFFF">is the primary site for nutrient digestion and absorption. It's made up of three segments - the duodenum, the jejunum and the ileum</td>
+    <td style="color:#FFFFFF">primary site for nutrient absorption and chemical digestion, absorbing nearly 90% of all food-derived nutrients, vitamins, and minerals into the bloodstream</td>
+  </tr>
+    <tr>
+    <!--Large intestine-->
+     <td style="color:#FFFFFF"><b>Large intestine</b></td>
+    <td style="color:#FFFFFF">muscular tube that runs between the cecum to the rectum. Use for consolidating waste, absorbing water and salts, and producing vitamins through gut bacteria</td>
+    <td style="color:#FFFFFF">use for compacting waste, absorbing remaining water and electrolytes, and harboring bacteria that produce vitamins B and K</td>
+  </tr>  
+  	<tr>
+    <!--Rectum-->
+     <td style="color:#FFFFFF"><b>Rectum</b></td>
+    <td style="color:#FFFFFF">holds the stool until your body is ready to push it out</td>
+    <td style="color:#FFFFFF">is essential for storing fecal matter temporarily and regulating defecation</td>
+  </tr>  
+  	<tr>
+    <!--Anus-->
+     <td style="color:#FFFFFF"><b>Anus</b></td>
+    <td style="color:#FFFFFF">last part of the digestive tract and the lining of the upper anus works to detect rectal contents and tell your body whether the contents are liquid, gas or solid</td>
+    <td style="color:#FFFFFF">use for waste elimination and fecal continence</td>
+  </tr>  
+</table>
+
+<hr width="600" size="5" color="#006400">
+
+<!--To learn more about the digestive system-->
+<p style="color: #568203;" align="justify"> if you want to learn more about the digestiv system, watch this video down below.<p>
+
+<iframe width="100%" height="391" src="https://www.youtube.com/embed/svkPGF0SbPA" title="Digestive system" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<blockquote>
+        <p style="color: #568203; font-size: 20px; align: justify;"><q>A full stomach means healthy learning</q></p>
+        <footer style="color: #568203;" align="justify">- Sir Val Jerecho Doria</footer>
+    </blockquote>
+    
+    <h3 style="color: #708238">Contact Me</h3>
+<form>
+    <label style="color: #568203;" for="name">Name:</label><br>
+    <input type="text" id="name" name="name"><br>
+    <label style="color: #568203;" for="email">Email:</label><br>
+    <input type="email" id="email" name="email"><br>
+    <label style="color: #568203;" for="subject">Subject:</label><br>
+    <input type="text" id="subject" name="subject"><br>
+    <label style="color: #568203;" for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="2" cols="70"></textarea><br>
+    <input type="submit" value="Send" style="color: #568203;">
+</form>
+
+<br>
+
+<hr width="600" size="5" color="#006400">
+
+<p style="border: 2px solid green; padding: 1em;  display: inline-block;"><a href="https://www.youtube.com/watch?v=Aq5WXmQQooo&list=RDAq5WXmQQooo&start_radio=1" target="_blank">Click is link for the next lesson</a></p>
+
+</body>
+</html>
